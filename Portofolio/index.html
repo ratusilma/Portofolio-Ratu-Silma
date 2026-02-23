@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Ratu Silma Amalia</title>
+    
+    <!-- Link ke CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased text-slate-200">
+
+    <!-- Navigasi -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 no-print">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-bold text-lg tracking-tight uppercase">Ratu Silma Amalia</div>
+            <ul class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                <li><a href="#about" class="hover:text-white transition">About</a></li>
+                <li><a href="#experience" class="hover:text-white transition">Experiences</a></li>
+                <li><a href="#achievements" class="hover:text-white transition">Achievements</a></li>
+                <li><a href="#certifications" class="hover:text-white transition">Certifications</a></li>
+                <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Halaman 1: Hero Section -->
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-6 hero-gradient pt-20">
+        <div class="w-40 h-40 bg-slate-800 rounded-full mb-8 overflow-hidden border-4 border-slate-700 shadow-xl">
+            <!-- PENTING: Pastikan file "profile.jpeg" ada di folder yang sama -->
+            <img src="profile.jpeg" alt="Ratu Silma Amalia" class="w-full h-full object-cover">
+        </div>
+        <h2 class="text-blue-400 font-semibold tracking-widest text-sm mb-2 uppercase">Informatics Engineering Student</h2>
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tighter">Silma's Portfolio</h1>
+        <p class="text-slate-400 max-w-2xl text-lg mb-10 leading-relaxed">
+            Selamat datang di ruang digital saya. Portofolio ini menampilkan perjalanan, proyek teknis, dan pertumbuhan profesional saya sebagai mahasiswa Teknik Informatika.
+        </p>
+        <div class="flex space-x-4 no-print">
+            <a href="#about" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-semibold transition shadow-lg shadow-blue-900/20">Explore Now</a>
+            <button onclick="window.print()" class="border border-slate-700 hover:bg-slate-800 px-8 py-3 rounded-full font-semibold transition flex items-center gap-2">
+                <i data-lucide="download" class="w-4 h-4"></i> Download PDF
+            </button>
+        </div>
+        <div class="mt-20 text-slate-500 text-xs tracking-widest uppercase">STMIK IKMI Cirebon</div>
+    </section>
+
+    <!-- Halaman 2: About -->
+    <section id="about" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 flex items-center">
+                    <span class="w-10 h-1 bg-blue-600 mr-4"></span>About Me
+                </h2>
+                <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                    Mahasiswa Teknik Informatika tahun ketiga di STMIK IKMI Cirebon yang gemar mengembangkan sistem berbasis web dan aplikasi praktis. Berpengalaman dalam proyek akademik, keterlibatan organisasi, dan pemanfaatan alat AI melalui structured prompting.
+                </p>
+                <!-- Sosial Media Otomatis -->
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/ratu-silma-amalia-90514924a/" target="_blank" class="flex items-center gap-2 text-slate-400 hover:text-blue-500 transition">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/ratusilma" target="_blank" class="flex items-center gap-2 text-slate-400 hover:text-white transition">
+                        <i data-lucide="github" class="w-5 h-5"></i> GitHub
+                    </a>
+                    <a href="https://instagram.com/silma_amalia" target="_blank" class="flex items-center gap-2 text-slate-400 hover:text-pink-500 transition">
+                        <i data-lucide="instagram" class="w-5 h-5"></i> Instagram
+                    </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-800 text-center">
+                    <div class="text-4xl font-bold text-blue-500 mb-2">10+</div>
+                    <div class="text-slate-400 text-sm uppercase tracking-wider">Sertifikasi</div>
+                </div>
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-800 text-center">
+                    <div class="text-4xl font-bold text-emerald-500 mb-2">10+</div>
+                    <div class="text-slate-400 text-sm uppercase tracking-wider">Proyek</div>
+                </div>
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-800 text-center col-span-2">
+                    <div class="text-4xl font-bold text-purple-500 mb-2">1+</div>
+                    <div class="text-slate-400 text-sm uppercase tracking-wider">Tahun Pengalaman</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman 3: Experiences -->
+    <section id="experience" class="py-24 px-6 bg-slate-900/50 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 flex items-center">
+                <span class="w-10 h-1 bg-blue-600 mr-4"></span>My Experiences
+            </h2>
+            <div class="space-y-12">
+                <div class="relative pl-8 border-l-2 border-slate-800">
+                    <div class="absolute w-4 h-4 bg-blue-600 rounded-full -left-[9px] top-1"></div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">DBS Coding Camp 2026</h3>
+                        <span class="text-blue-400 text-sm font-medium">Desember 2025 - Saat Ini</span>
+                    </div>
+                    <p class="text-slate-400 mb-4 italic">Dicoding</p>
+                    <ul class="list-disc list-outside ml-4 text-slate-500 space-y-2">
+                        <li>Mengikuti program pelatihan intensif di bidang teknologi dan pemrograman.</li>
+                        <li>Mempelajari serta mengimplementasikan materi terkait pengembangan software.</li>
+                    </ul>
+                </div>
+                <div class="relative pl-8 border-l-2 border-slate-800">
+                    <div class="absolute w-4 h-4 bg-slate-700 rounded-full -left-[9px] top-1"></div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">Divisi Creative & Broadcast</h3>
+                        <span class="text-blue-400 text-sm font-medium">Juli 2023 - Saat Ini</span>
+                    </div>
+                    <p class="text-slate-400 mb-4 italic">Organisasi Mahasiswa STMIK IKMI Cirebon</p>
+                    <ul class="list-disc list-outside ml-4 text-slate-500 space-y-2">
+                        <li>Membuat dan mengelola konten digital untuk publikasi kegiatan kampus.</li>
+                    </ul>
+                </div>
+                <div class="relative pl-8 border-l-2 border-slate-800">
+                    <div class="absolute w-4 h-4 bg-slate-700 rounded-full -left-[9px] top-1"></div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">Wakil Ketua</h3>
+                        <span class="text-blue-400 text-sm font-medium">2023 - 2024</span>
+                    </div>
+                    <p class="text-slate-400 mb-4 italic">UKM Seni dan Budaya STMIK IKMI Cirebon</p>
+                    <ul class="list-disc list-outside ml-4 text-slate-500 space-y-2">
+                        <li>Mengkoordinasikan program kerja dan kegiatan event musik internal kampus.</li>
+                    </ul>
+                </div>
+                <div class="relative pl-8 border-l-2 border-slate-800">
+                    <div class="absolute w-4 h-4 bg-slate-700 rounded-full -left-[9px] top-1"></div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">Project Lead</h3>
+                        <span class="text-blue-400 text-sm font-medium">Oktober 2025</span>
+                    </div>
+                    <p class="text-slate-400 mb-4 italic">BeatBlitz Competition</p>
+                    <ul class="list-disc list-outside ml-4 text-slate-500 space-y-2">
+                        <li>Memimpin perencanaan dan pelaksanaan lomba dari tahap konsep hingga evaluasi.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman 4: Achievements -->
+    <section id="achievements" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 flex items-center">
+            <span class="w-10 h-1 bg-emerald-500 mr-4"></span>Achievements
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Achievement 1 -->
+            <div class="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden hover:border-emerald-500 transition group">
+                <div class="h-48 bg-slate-700 overflow-hidden">
+                    <img src="Business Case.jpeg" alt="Business Case" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i data-lucide="trophy" class="w-6 h-6 text-emerald-500"></i>
+                        <h3 class="text-xl font-bold">Business Case Competition</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm">Berpartisipasi dalam pemecahan masalah bisnis strategis dengan analisis data dan solusi inovatif.</p>
+                </div>
+            </div>
+
+            <!-- Achievement 2 -->
+            <div class="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden hover:border-emerald-500 transition group">
+                <div class="h-48 bg-slate-700 overflow-hidden">
+                    <img src="Speech.jpeg" alt="Speech Competition" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i data-lucide="mic-2" class="w-6 h-6 text-emerald-500"></i>
+                        <h3 class="text-xl font-bold">Speech Competition</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm">Mengasah kemampuan public speaking dan penyampaian gagasan secara persuasif di depan audiens.</p>
+                </div>
+            </div>
+
+            <!-- Achievement 3 -->
+            <div class="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden hover:border-emerald-500 transition group">
+                <div class="h-48 bg-slate-700 overflow-hidden">
+                    <img src="pitcdeck.jpeg" alt="Pitch Deck" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i data-lucide="presentation" class="w-6 h-6 text-emerald-500"></i>
+                        <h3 class="text-xl font-bold">Pitch Deck Competition</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm">Merancang presentasi ide bisnis yang komprehensif untuk menarik minat stakeholder/investor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman 5: Certifications (7 Sertifikat) -->
+    <section id="certifications" class="py-24 px-6 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 flex items-center">
+                <span class="w-10 h-1 bg-blue-600 mr-4"></span>Certifications
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Cert 1 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="logika pemrograman.jpeg" alt="Logika" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">Logika Pemrograman</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Dicoding Indonesia</p>
+                    </div>
+                </div>
+                <!-- Cert 2 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="visualisasi data.jpeg" alt="Visualisasi" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">Visualisasi Data</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Dicoding Indonesia</p>
+                    </div>
+                </div>
+                <!-- Cert 3 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="Data Science.jpeg" alt="Data Science" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">Data Science</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Dicoding Indonesia</p>
+                    </div>
+                </div>
+                <!-- Cert 4 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="python.jpeg" alt="Python" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">Belajar Python</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Dicoding Indonesia</p>
+                    </div>
+                </div>
+                <!-- Cert 5 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="cisco.jpeg" alt="Cisco" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">Introducing Network</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Cisco Academy</p>
+                    </div>
+                </div>
+                <!-- Cert 6 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="C++.jpeg" alt="C++" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">Programming C++</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Authorize Academy</p>
+                    </div>
+                </div>
+                <!-- Cert 7 -->
+                <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden group">
+                    <img src="OKM.jpeg" alt="OKM" class="h-32 w-full object-cover group-hover:scale-105 transition">
+                    <div class="p-4">
+                        <h4 class="font-bold text-sm mb-1">VSGA - Digitalent</h4>
+                        <p class="text-slate-500 text-[10px] uppercase">Digitalent Kominfo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman 6: Contact -->
+    <section id="contact" class="py-24 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-16">Contact Me</h2>
+        <form class="space-y-6 no-print max-w-2xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-6">
+                <input type="text" class="form-input" placeholder="Nama Lengkap">
+                <input type="email" class="form-input" placeholder="Email">
+            </div>
+            <textarea rows="4" class="form-input" placeholder="Pesan Anda..."></textarea>
+            <button class="w-full bg-blue-600 py-4 rounded-xl font-bold hover:bg-blue-700 transition">Send Message</button>
+        </form>
+        <div class="mt-20 flex justify-center space-x-12">
+            <a href="https://github.com/ratusilma" target="_blank" class="text-slate-500 hover:text-white transition"><i data-lucide="github" class="w-8 h-8"></i></a>
+            <a href="https://www.linkedin.com/in/ratu-silma-amalia-90514924a/" target="_blank" class="text-slate-500 hover:text-blue-500 transition"><i data-lucide="linkedin" class="w-8 h-8"></i></a>
+            <a href="https://instagram.com/silma_amalia" target="_blank" class="text-slate-500 hover:text-pink-500 transition"><i data-lucide="instagram" class="w-8 h-8"></i></a>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Ratu Silma Amalia. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
